@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unlimited Gradient Colors - CSS & Wallpapers</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <h1>🎨 Unlimited Gradient Colors</h1>
+            <p>Find beautiful gradients for your backgrounds, designs, and wallpapers</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="search-section">
+            <input type="text" class="search-box" id="searchBox" placeholder="Search gradients by name or color...">
+        </div>
+
+        <div class="stats">
+            <h3>Available Gradients: <span id="gradientCount">0</span></h3>
+            <p>A curated collection of beautiful, ready-to-use CSS gradients</p>
+        </div>
+
+        <div class="categories">
+            <button class="category-btn active" data-category="all">All Gradients</button>
+            <button class="category-btn" data-category="vibrant">Vibrant</button>
+            <button class="category-btn" data-category="pastel">Pastel</button>
+            <button class="category-btn" data-category="ocean">Ocean</button>
+            <button class="category-btn" data-category="sunset">Sunset</button>
+            <button class="category-btn" data-category="forest">Forest</button>
+            <button class="category-btn" data-category="royal">Royal</button>
+        </div>
+
+        <div class="gradients-grid" id="gradientsGrid">
+            <div class="loading">Loading beautiful gradients...</div>
+        </div>
+    </main>
+
+    <div class="modal" id="gradientModal">
+        <div class="modal-content">
+            <span class="close-modal" id="closeModal">&times;</span>
+            <h2 id="modalGradientName">Gradient Name</h2>
+            <div class="modal-gradient-preview" id="modalGradientPreview"></div>
+            <div class="modal-info">
+                <p><strong>Colors:</strong> <span id="modalGradientColors"></span></p>
+                <div class="css-code-container">
+                    <pre><code id="modalGradientCss"></code></pre>
+                </div>
+                <button class="copy-btn" id="copyCssBtn">Copy CSS Code</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
