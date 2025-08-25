@@ -1,4 +1,4 @@
-document.addEventListener('DOMContentLoaded', () => {
+Document.addEventListener('DOMContentLoaded', () => {
 
     const gradientDatabase = {
         vibrant: [
@@ -29,7 +29,7 @@ document.addEventListener('DOMContentLoaded', () => {
         ],
         royal: [
             { name: 'Royal Majesty', colors: ['#8A2387', '#E94057', '#F27121'], css: 'linear-gradient(to right, #8A2387, #E94057, #F27121)' },
-            { name: 'King's Gold', colors: ['#D4AF37', '#B48811'], css: 'linear-gradient(to right, #D4AF37, #B48811)' },
+            { name: 'King\'s Gold', colors: ['#D4AF37', '#B48811'], css: 'linear-gradient(to right, #D4AF37, #B48811)' },
             { name: 'Purple Heart', colors: ['#6a3093', '#a044ff'], css: 'linear-gradient(to right, #6a3093, #a044ff)' }
         ]
     };
